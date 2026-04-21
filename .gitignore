@@ -1,0 +1,76 @@
+# Compiled source #
+###################
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.out
+
+# Packages #
+############
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Logs and databases #
+######################
+*.log
+*.sql
+*.sqlite
+
+# OS generated files #
+######################
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files #
+######################
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Build folders #
+#################
+build/
+dist/
+out/
+
+# CMake #
+#########
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Environment files #
+#####################
+.env
+
+# Node (if used) #
+##################
+node_modules/
+
+# Python (if used) #
+####################
+__pycache__/
+*.pyc
+
+# Mac system files #
+####################
+.AppleDouble
+.LSOverride
+
+# Windows system files #
+########################
+ehthumbs.db
+Desktop.ini
